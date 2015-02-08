@@ -12,10 +12,10 @@ In this tutorial, we will go over the basics of the Löve Bone API.
 - Making a visual appearance for the actor
 - Making the actor play the animation
 
-Require the [library](https://github.com/GeekWithALife/boner/tree/master/boner):
+Require the [library](https://github.com/GeekWithALife/love-bone/tree/master/lovebone):
 
 ```lua
-local boner = require("boner");
+local lovebone = require("lovebone");
 ```
 
 #### Making the skeleton
@@ -24,7 +24,7 @@ Create a [Skeleton](#skeleton) out of [Bones](#bone):
 
 ```lua
 -- Create the skeleton.
-local mySkeleton = boner.newSkeleton();
+local mySkeleton = lovebone.newSkeleton();
 
 -- Add bones to the skeleton
 local NUM_SEGMENTS = 9;
@@ -43,7 +43,7 @@ for i = 1, NUM_SEGMENTS do
 	local rotation = 0;
 	local translation = {0, 0};
 	local scale = {1, 1};
-	local bone = boner.newBone(parent, i, offset, rotation, translation, scale);
+	local bone = lovebone.newBone(parent, i, offset, rotation, translation, scale);
 	mySkeleton:SetBone(name, bone);
 end
 ```
@@ -63,7 +63,7 @@ Create an [Animation](#animation):
 
 ```lua
 -- Create an animation.
-local myAnimation = boner.newAnimation(mySkeleton);
+local myAnimation = lovebone.newAnimation(mySkeleton);
 for i = 1, NUM_SEGMENTS do
 	local name = boneName .. i;
 	myAnimation:AddKeyFrame(name, 2, math.rad(5*i), nil, nil);
@@ -81,7 +81,7 @@ Create an [Actor](#actor):
 
 ```lua
 -- Create an actor.
-myActor = boner.newActor(mySkeleton);
+myActor = lovebone.newActor(mySkeleton);
 ```
 
 Now we have an actor, but it's just a set of bones right now. We need to attach a skin to it.
@@ -102,7 +102,7 @@ for i = 1, 3 do
 		if (hasBlue) then b = 255; end
 		return r, g, b, 255;
 	end);
-	boneVisuals[i] = boner.newVisual(imageData);
+	boneVisuals[i] = lovebone.newVisual(imageData);
 	local vw, vh = boneVisuals[i]:GetDimensions();
 	boneVisuals[i]:SetOrigin(0, vh/2);
 end
@@ -117,7 +117,7 @@ Using the visuals we just made, make an [Attachment](#attachment) for each [Bone
 for i = 1, NUM_SEGMENTS do
 	local name = boneName .. i;
 	local vis = boneVisuals[((i - 1) % 3) + 1];
-	local myAttachment = boner.newAttachment(vis);
+	local myAttachment = lovebone.newAttachment(vis);
 	myActor:SetAttachment(name, "skin", myAttachment);
 end
 ```
@@ -200,10 +200,10 @@ end
 
 #### The Result
 
-[Full Code](https://github.com/GeekWithALife/boner/blob/master/examples/basic/)
+[Full Code](https://github.com/GeekWithALife/love-bone/blob/master/examples/basic/)
 
 <p align="center">
-  <img src="https://github.com/geekwithalife/boner/blob/master/images/basic.gif?raw=true" alt="button"/>
+  <img src="https://github.com/geekwithalife/love-bone/blob/master/images/basic.gif?raw=true" alt="button"/>
 </p>
 
 ## Intermediate

@@ -1,4 +1,4 @@
-### Basic
+## Basic
 
 In this tutorial, we will go over the basics of the Löve Bone API.
 - Building a skeleton
@@ -201,7 +201,7 @@ end
   <img src="https://github.com/geekwithalife/boner/blob/master/images/basic.gif?raw=true" alt="button"/>
 </p>
 
-### Intermediate
+## Intermediate
 
 In this tutorial, we will build upon the basic tutorial with some intermediate concepts.
 - Writing a reskin method
@@ -210,6 +210,6 @@ In this tutorial, we will build upon the basic tutorial with some intermediate c
 
 Coming soon.
 
-### Advanced
+## Advanced
 
 Coming soon.

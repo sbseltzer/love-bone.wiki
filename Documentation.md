@@ -1,5 +1,5 @@
 
-## Table of Contents
+### Table of Contents
 * [Actor](#actor)
 * [Skeleton](#skeleton)
 * [Bone](#bone)

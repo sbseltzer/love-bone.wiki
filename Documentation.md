@@ -12,19 +12,42 @@
 
 ## Library
 
-**`newBone(parent, layer, offset, defaultRotation, defaultTranslation, defaultScale)`:**
+The library consists mostly of constructor methods.
 
-**`newSkeleton()`:**
+---
 
-**`newAnimation(skeleton)`:**
+**`newBone(parent, layer, offset, defaultRotation, defaultTranslation, defaultScale)`:** See [Bone](#bone)
 
-**`newActor(skeleton, skinData)`:**
+---
 
-**`newVisual(vis, ...)`:**
+**`newSkeleton()`:** See [Skeleton](#skeleton)
 
-**`newAttachment(visual)`:**
+---
 
-**`isType(t, typeName)`:**
+**`newAnimation(skeleton)`:** See [Animation](#animation)
+
+---
+
+**`newActor(skeleton, skinData)`:** See [Actor](#actor)
+
+---
+
+**`newVisual(vis, ...)`:** See [Visual](#visual)
+
+---
+
+**`newAttachment(visual)`:** See [Attachment](#attachment)
+
+---
+
+**`isType(t, typeName)`:** Allows you to type check objects created using the library.
+
+```lua
+-- This will print 'true'
+print(lovebone.isType(lovebone.newSkeleton(), "Skeleton"));
+```
+
+---
 
 ## Objects
 The object heirarchy is as follows.

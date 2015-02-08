@@ -1,6 +1,3 @@
-
-## Tutorials
-
 ### Basic
 
 In this tutorial, we will go over the basics of the Löve Bone API.

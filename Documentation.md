@@ -11,7 +11,7 @@
 The object heirarchy is as follows.
 
 <p align="center">
-  <img src="https://github.com/geekwithalife/boner/blob/master/images/objects.png?raw=true" alt="button"/>
+  <img src="https://github.com/geekwithalife/love-bone/blob/master/images/objects.png?raw=true" alt="button"/>
 </p>
 
 ### Actor
@@ -19,7 +19,7 @@ The object heirarchy is as follows.
 Actors are what ties everything together.  They must hold a reference to a skeleton definition before they can be used.
 
 ```lua
-local actor = boner.newActor(skeleton);
+local actor = lovebone.newActor(skeleton);
 ```
 
 To use them, you must call their update and draw methods.
@@ -42,7 +42,7 @@ end
 **`GetSkeleton():`** returns a reference of the currently used skeleton. See [Skeleton](#skeleton) for more details.
 
 ```lua
-skeleton = boner.newSkeleton();
+skeleton = lovebone.newSkeleton();
 ...
 actor:SetSkeleton(skeleton);
 ...
@@ -72,7 +72,7 @@ eventhandler = actor:GetEventHandler();
 **`GetAttachment(boneName, attachName):`** returns the attachment in the attachName slot of the bone with name boneName.
 
 ```lua
-attachment = boner.newAttachment(boner.newVisual("images/gun.png"));
+attachment = lovebone.newAttachment(lovebone.newVisual("images/gun.png"));
 actor:SetAttachment("hand", "gun", attachment);
 ...
 attachment = actor:GetAttachment("hand", "gun");
@@ -133,7 +133,7 @@ end
 Every actor needs a skeleton.  Skeletons never change state.  They are merely a reference for actors so they know what their bone structure looks like and what skins/animations are available to them.
 
 ```lua
-local skeleton = boner.newSkeleton();
+local skeleton = lovebone.newSkeleton();
 skeleton:SetBone(boneName, bone);
 ...
 skeleton:Validate();
@@ -175,7 +175,7 @@ skeleton:BuildRenderOrder();
 Bones are objects that are used to create skeletons.
 
 ```lua
-local bone = boner.newBone(parent, layer, offset, defaultRotation, defaultTranslation, defaultScale);
+local bone = lovebone.newBone(parent, layer, offset, defaultRotation, defaultTranslation, defaultScale);
 ```
 
 #### Methods
@@ -265,9 +265,9 @@ Visuals are an abstraction for visible elements. They could be an image, a canva
 
 ```lua
 local visual;
-visual = boner.newVisual(imagePath | imageData | image | canvas, quad | x, y, w, h);
-visual = boner.newVisual(particleEmitter);
-visual = boner.newVisual(mesh);
+visual = lovebone.newVisual(imagePath | imageData | image | canvas, quad | x, y, w, h);
+visual = lovebone.newVisual(particleEmitter);
+visual = lovebone.newVisual(mesh);
 
 local vw, vh = visual:GetDimensions();
 visual:SetOrigin(vw/2, vh/2);
@@ -323,7 +323,7 @@ Attachments are used to attach a Visual object to a bone on an Actor. Skins are 
 In many cases, multiple attachments could use the same visual (i.e. images). In some cases, you may want to have each attachment have a unique visual. It all depends on your individual needs.
 
 ```lua
-local attachment = boner.newAttachment(visual);
+local attachment = lovebone.newAttachment(visual);
 actor:SetAttachment(boneName, attachName, attachment);
 ```
 

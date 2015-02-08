@@ -1,13 +1,32 @@
 ## Table of Contents
-* [Actor](#actor)
-* [Skeleton](#skeleton)
-* [Bone](#bone)
-* [Animation](#animation)
-* [Visual](#visual)
-* [Attachment](#attachment)
-* [EventHandler](#eventhandler)
-* [Transformer](#transformer)
+* [Library](#library)
+* [Objects](#objects)
+  * [Actor](#actor)
+  * [Skeleton](#skeleton)
+  * [Bone](#bone)
+  * [Animation](#animation)
+  * [Visual](#visual)
+  * [Attachment](#attachment)
+  * [EventHandler](#eventhandler)
+  * [Transformer](#transformer)
 
+## Library
+
+**`newBone(parent, layer, offset, defaultRotation, defaultTranslation, defaultScale)`:**
+
+**`newSkeleton()`:**
+
+**`newAnimation(skeleton)`:**
+
+**`newActor(skeleton, skinData)`:**
+
+**`newVisual(vis, ...)`:**
+
+**`newAttachment(visual)`:**
+
+**`isType(t, typeName)`:**
+
+## Objects
 The object heirarchy is as follows.
 
 <p align="center">
